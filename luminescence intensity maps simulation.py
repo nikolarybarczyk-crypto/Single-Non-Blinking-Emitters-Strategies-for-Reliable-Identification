@@ -27,7 +27,7 @@ def psf_function(X, Y, wavelength, NA):
 
     with np.errstate(divide='ignore', invalid='ignore'):
         psf = (2 * j1(r_scaled) / r_scaled) ** 2
-    psf[r == 0] = 1  # Uniknięcie NaN w środku Airy'ego
+    psf[r == 0] = 1
     return psf
 
 
